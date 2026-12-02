@@ -1,0 +1,66 @@
+.wrap {
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.table th,
+.table td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.table th {
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 600;
+  background: #fafbfe;
+}
+
+.table tr:last-child td {
+  border-bottom: none;
+}
+
+.right {
+  text-align: right !important;
+  font-variant-numeric: tabular-nums;
+}
+
+.income {
+  color: var(--income);
+  font-weight: 600;
+}
+
+.expense {
+  color: var(--expense);
+  font-weight: 600;
+}
+
+.actions {
+  text-align: right !important;
+}
+
+.iconBtn {
+  border: none;
+  background: none;
+  color: var(--primary);
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.iconBtn:hover {
+  background: var(--bg);
+}
+
+.danger {
+  color: var(--expense);
+}

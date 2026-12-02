@@ -1,0 +1,22 @@
+databases:
+  - name: fintrack-db
+    plan: free
+    databaseName: fintrack
+
+services:
+  - type: web
+    name: fintrack-api
+    runtime: node
+    rootDir: server
+    plan: free
+    buildCommand: npm install && npm run db:init
+    startCommand: npm start
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: fintrack-db
+          property: connectionString
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CLIENT_ORIGIN
+        sync: false
